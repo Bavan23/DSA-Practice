@@ -185,6 +185,6 @@
 - **Day 182:** Practised Binary Search Trees in Java - 26/11/2026      
 - **Day 183:** Practised Binary Search Trees in Java - 27/11/2026
 - **Day 184:** Started the NEETCODE 150 series and practised Arrays & Hashing in Java - 1/12/2026      
-- **Day 184:** Started the NEETCODE 150 series and practised Arrays & Hashing in Java - 2/12/2026
-- **Day 185:** Started the NEETCODE 150 series and practised Arrays & Hashing in Java - 3/12/2026
-- **Day 186:** Started the NEETCODE 150 series and practised Stack in Java - 4/12/2026      
+- **Day 185:** Started the NEETCODE 150 series and practised Arrays & Hashing in Java - 2/12/2026
+- **Day 186:** Started the NEETCODE 150 series and practised Arrays & Hashing in Java - 3/12/2026
+- **Day 187:** Started the NEETCODE 150 series and practised Stack in Java - 4/12/2026      
