@@ -188,6 +188,7 @@
 - **Day 185:** Started the NEETCODE 150 series and practised Arrays & Hashing in Java - 2/12/2026
 - **Day 186:** Started the NEETCODE 150 series and practised Arrays & Hashing in Java - 3/12/2026
 - **Day 187:** Started the NEETCODE 150 series and practised Stack in Java - 4/12/2026
-- **Day 187:** Started the NEETCODE 150 series and practised Stack in Java - 5/12/2026
-- **Day 187:** Started the NEETCODE 150 series and practised Pointers in Java - 6/12/2026      
+- **Day 188:** Started the NEETCODE 150 series and practised Stack in Java - 5/12/2026
+- **Day 189:** Started the NEETCODE 150 series and practised Two Pointers in Java - 6/12/2026
+- **Day 190:** Started the NEETCODE 150 series and practised Two Pointers in Java - 7/12/2026      
   
