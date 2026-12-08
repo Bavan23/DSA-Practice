@@ -190,5 +190,6 @@
 - **Day 187:** Started the NEETCODE 150 series and practised Stack in Java - 4/12/2026
 - **Day 188:** Started the NEETCODE 150 series and practised Stack in Java - 5/12/2026
 - **Day 189:** Started the NEETCODE 150 series and practised Two Pointers in Java - 6/12/2026
-- **Day 190:** Started the NEETCODE 150 series and practised Two Pointers in Java - 7/12/2026      
+- **Day 190:** Started the NEETCODE 150 series and practised Two Pointers in Java - 7/12/2026
+- **Day 191:** Started the NEETCODE 150 series and practised Binary Search in Java - 8/12/2026      
   
