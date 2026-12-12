@@ -192,5 +192,6 @@
 - **Day 189:** Started the NEETCODE 150 series and practised Two Pointers in Java - 6/12/2026
 - **Day 190:** Started the NEETCODE 150 series and practised Two Pointers in Java - 7/12/2026
 - **Day 191:** Started the NEETCODE 150 series and practised Binary Search in Java - 8/12/2026      
-- **Day 192:** Started the NEETCODE 150 series and practised Binary Search in Java - 10/12/2026      
+- **Day 192:** Started the NEETCODE 150 series and practised Binary Search in Java - 10/12/2026
+- **Day 193:** Started the NEETCODE 150 series and practised Binary Search in Java - 12/12/2026      
   
