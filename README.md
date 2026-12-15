@@ -195,5 +195,6 @@
 - **Day 192:** Started the NEETCODE 150 series and practised Binary Search in Java - 10/12/2026
 - **Day 193:** Started the NEETCODE 150 series and practised Binary Search in Java - 12/12/2026      
 - **Day 194:** Started the NEETCODE 150 series and practised Sliding Window in Java - 13/12/2026      
-- **Day 195:** Started the NEETCODE 150 series and practised Sliding Window in Java - 14/12/2026      
+- **Day 195:** Started the NEETCODE 150 series and practised Sliding Window in Java - 14/12/2026
+- **Day 196:** Started the NEETCODE 150 series and practised Sliding Window in Java - 15/12/2026      
   
