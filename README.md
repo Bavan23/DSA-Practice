@@ -198,5 +198,6 @@
 - **Day 195:** Started the NEETCODE 150 series and practised Sliding Window in Java - 14/12/2026
 - **Day 196:** Started the NEETCODE 150 series and practised Sliding Window in Java - 15/12/2026
 - **Day 197:** Started the NEETCODE 150 series and practised Sliding Window in Java - 16/12/2026      
-- **Day 197:** Started the NEETCODE 150 series and practised Linked List in Java - 17/12/2026      
+- **Day 197:** Started the NEETCODE 150 series and practised Linked List in Java - 17/12/2026
+- **Day 198:** Started the NEETCODE 150 series and practised Linked List in Java - 18/12/2026      
   
