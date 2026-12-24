@@ -204,3 +204,4 @@
 - **Day 201:** Started the NEETCODE 150 series and practised Trees in Java - 20/12/2026
 - **Day 202:** Started the NEETCODE 150 series and practised Trees in Java - 22/12/2026
 - **Day 203:** Started the NEETCODE 150 series and practised Trees in Java - 23/12/2026 
+- **Day 204:** Started the NEETCODE 150 series and practised Trees in Java - 24/12/2026 
